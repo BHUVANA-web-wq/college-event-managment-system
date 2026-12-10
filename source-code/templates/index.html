@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Management</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>College Event Management System</h1>
+        <p>Discover. Participate. Celebrate.</p>
+    </header>
+
+    <main>
+        <h2>Welcome to Our College Events Portal</h2>
+        <p>Explore upcoming events and register online.</p>
+
+        <button onclick="showMessage()">
+            Explore Events
+        </button>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
