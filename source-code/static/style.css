@@ -1,30 +1,95 @@
-body {
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
+    background: #f4f6fb;
+    color: #222;
+}
+
+nav {
+    background: #172554;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #172554, #4338ca);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: white;
+    color: #172554;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+section {
+    padding: 60px 7%;
     text-align: center;
 }
 
-header {
-    background-color: #263b70;
-    color: white;
-    padding: 35px;
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
 }
 
-main {
-    margin: 80px auto;
+.event-card {
+    background: white;
     padding: 30px;
+    width: 270px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+.event-card p {
+    margin: 20px 0;
 }
 
 button {
-    background-color: #263b70;
+    background: #4338ca;
     color: white;
-    padding: 12px 25px;
     border: none;
+    padding: 12px 20px;
     border-radius: 6px;
     cursor: pointer;
 }
 
-button:hover {
-    background-color: #405b9b;
+#about p {
+    margin-top: 20px;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    padding: 25px;
+    text-align: center;
 }
